@@ -1,0 +1,15 @@
+services:
+  spring-mcp-hitl-guard:
+    build: .
+    ports:
+      - "8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    environment:
+      - SERVER_PORT=8080
+      - HITL_PREVIEW_TTL_SECONDS=300
