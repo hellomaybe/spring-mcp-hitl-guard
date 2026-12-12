@@ -2,6 +2,7 @@
 
 > **Production-pattern reference implementation in Java 17 / Spring Boot 4 for safely connecting LLMs & MCP tool clients to regulated enterprise backends.**
 
+[![CI](https://github.com/hellomaybe/spring-mcp-hitl-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/hellomaybe/spring-mcp-hitl-guard/actions/workflows/ci.yml)
 [![Java 17](https://img.shields.io/badge/Java-17-124734.svg)](https://adoptium.net/)
 [![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4.0.3-1d6b50.svg)](https://spring.io/projects/spring-boot)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
